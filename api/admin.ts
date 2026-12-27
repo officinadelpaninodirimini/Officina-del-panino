@@ -6,7 +6,13 @@ import { handleUploadPresigned, type HandleUploadPresignedBody } from "@vercel/b
 import { handleAdmin, isAuthed } from "../server/admin-core.js";
 import { githubStorage } from "../server/admin-github.js";
 
-const REPO = "fabiobilo2004-source/Officina-del-panino";
+// Progetto GitHub in cui il pannello salva: si imposta su Vercel con GITHUB_REPO ("utente/progetto").
+// Va bene anche l'indirizzo completo copiato dal browser. Se manca, si usa il progetto originale.
+const REPO = (process.env.GITHUB_REPO ?? "")
+  .trim()
+  .replace(/^(https?:\/\/)?(www\.)?github\.com\//i, "")
+  .replace(/\/+$/, "")
+  .replace(/\.git$/i, "") || "fabiobilo2004-source/Officina-del-panino";
 
 type VercelRequest = IncomingMessage & { body?: unknown };
 
