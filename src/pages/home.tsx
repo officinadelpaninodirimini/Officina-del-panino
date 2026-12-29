@@ -516,7 +516,7 @@ export default function Home() {
       <section className="py-24 bg-card border-b border-border/30">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-display text-primary mb-2">{t.creations[lang]}</h2>
+            <h2 className="text-4xl md:text-5xl font-display text-white mb-2">{t.creations[lang]}</h2>
             <div className="w-12 h-px bg-primary mx-auto" />
           </div>
 
