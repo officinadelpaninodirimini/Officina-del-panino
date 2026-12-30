@@ -42,7 +42,7 @@
     "/::h2::LE NOSTRE CREAZIONI::0": {
       "font": "Rubik Dirt",
       "texts": [
-        "[rosso]LE NOSTRE CREAZIONI[/]"
+        "LE NOSTRE [rosso]CREAZIONI[/]"
       ]
     },
     "/::h2::LA NOSTRA STORIA::0": {
