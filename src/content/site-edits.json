@@ -40,7 +40,10 @@
       "font": "Rubik Dirt"
     },
     "/::h2::LE NOSTRE CREAZIONI::0": {
-      "font": "Rubik Dirt"
+      "font": "Rubik Dirt",
+      "texts": [
+        "[bianco]LE NOSTRE[/] CREAZIONI"
+      ]
     },
     "/::h2::LA NOSTRA STORIA::0": {
       "font": "Rubik Dirt"
